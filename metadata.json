@@ -1,0 +1,6 @@
+{
+  "name": "CineStream",
+  "description": "CineStream is a free streaming hub for movies and TV series. Browse trending titles, search across genres, and watch in HD with watch parties and subtitle translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
